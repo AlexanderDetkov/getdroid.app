@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open source AI agents for Android, compared (2026) | Droid</title>
+<meta name="description" content="Droid, Droidance, OpenDroid, Open-AutoGLM and mobile-use compared: which Android AI agents run on the phone itself, which need a computer, root or an API key, and which are free.">
+<link rel="canonical" href="https://getdroid.app/android-ai-agents/">
+<meta property="og:title" content="Open source AI agents for Android, compared (2026) | Droid"><meta property="og:description" content="Droid, Droidance, OpenDroid, Open-AutoGLM and mobile-use compared: which Android AI agents run on the phone itself, which need a computer, root or an API key, and which are free.">
+<meta property="og:url" content="https://getdroid.app/android-ai-agents/"><meta property="og:image" content="https://getdroid.app/media/card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../media/dash-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../fonts/google-sans-flex.css"><link rel="stylesheet" href="../style.css?v=75"><style>
+.g{max-width:720px;margin:0 auto;padding:28px var(--pad) 64px;font-family:var(--sans);color:var(--ink-2);line-height:1.6;font-size:17px}
+.g header{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
+.g header a.home{display:flex;gap:8px;align-items:center;color:var(--ink);text-decoration:none;font-weight:600}
+.g h1{font-family:var(--display);color:var(--ink);font-size:clamp(30px,6vw,44px);line-height:1.12;letter-spacing:-.02em;margin:0 0 14px}
+.g .lede{font-size:20px;color:var(--ink-3);margin:0 0 24px}
+.g h2{font-family:var(--display);color:var(--ink);font-size:24px;margin:36px 0 8px}
+.g video{width:100%;max-width:320px;border-radius:24px;display:block;margin:8px auto 24px;background:var(--panel)}
+.g .cta{display:inline-block;background:var(--brand);color:#fff;border-radius:999px;padding:12px 22px;text-decoration:none;font-weight:600;margin:4px 8px 4px 0}
+.g .cta.alt{background:var(--lavender);color:var(--lavender-ink)}
+.g ol li,.g ul li{margin:6px 0}
+.g .faq b{color:var(--ink);display:block;margin-top:18px}
+.g footer{margin-top:48px;color:var(--faint);font-size:14px}
+.g a{color:var(--brand)}
+</style>
+</head><body><main class="g">
+<header><a class="home" href="../"><img src="../media/dash-icon.svg" width="28" height="28" alt="">Droid</a><a class="cta" href="https://getdroid.app/get/?ref=seo-compare">Get Droid free</a></header>
+<h1>Open source AI agents for Android, compared</h1><p class="lede">Several open source projects let an AI use your Android apps. They differ in where they run, what you set up, and what you pay for the AI.</p>
+<video src="../media/loop-tall.mp4" poster="../media/loop-tall.jpg" autoplay muted loop playsinline></video>
+<style>.g .tbl{overflow-x:auto;margin:12px 0 8px}.g table{border-collapse:collapse;font-size:15px;min-width:640px}.g th,.g td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line,#ddd);vertical-align:top}.g th{color:var(--ink)}.g td:first-child{font-weight:600;color:var(--ink);white-space:nowrap}</style><p>Some of them run on the phone as an app. Others run on a computer and drive the phone over a USB cable. Here is how the open source options compare, from each project's own README (December 2026).</p>
+<div class="tbl"><table>
+<tr><th>Project</th><th>Runs on</th><th>Setup</th><th>AI</th><th>License</th></tr>
+<tr><td>Droid</td><td>The phone, on a hidden screen of its own</td><td>Install the APK; pair Wireless debugging once (or root). Android 14+</td><td>Free models with no account, your ChatGPT account, or a Claude plan</td><td>GPL-3.0</td></tr>
+<tr><td>Droidance</td><td>The phone, on a background virtual display</td><td>Install the APK; pair Wireless debugging once</td><td>Your own API key</td><td>Apache-2.0</td></tr>
+<tr><td>OpenDroid</td><td>The phone, through Accessibility Service</td><td>Build from source (JDK 21, Android SDK 35)</td><td>API keys for 13 providers, or local Ollama</td><td>See repo</td></tr>
+<tr><td>Open-AutoGLM</td><td>A computer, driving the phone over ADB</td><td>Python, USB cable, USB debugging, ADB Keyboard</td><td>Zhipu or ModelScope API key, or your own GPU (24 GB+)</td><td>Apache-2.0</td></tr>
+<tr><td>mobile-use</td><td>A computer, driving the phone over ADB</td><td>Python and uv, ADB, USB debugging</td><td>Your own API key</td><td>Apache-2.0</td></tr>
+</table></div>
+<h2>How to choose</h2><ul>
+<li><b>No computer, no API key:</b> Droid. It starts with free AI models and no account, and it can use the ChatGPT or Claude plan you already pay for.</li>
+<li><b>Keep using your phone while it works:</b> Droid and Droidance both work on a separate screen, so the agent doesn't take over yours.</li>
+<li><b>Research and benchmarks:</b> Open-AutoGLM and mobile-use run from a computer, which suits testing many devices or emulators.</li></ul>
+<h2>What Droid does differently</h2><ul>
+<li><b>Real errands, not just taps.</b> It runs Claude Code, Codex or OpenCode on the phone, so the agent can read across your apps, remember how you like things done and run several tasks at once.</li>
+<li><b>Answers you can tap.</b> Results come back as a small app with the next step a button away, instead of a page of text.</li>
+<li><b>15 languages, by voice.</b> Hold the power button and talk, including Hindi, Indonesian, Chinese and Russian.</li>
+<li><b>No Droid servers.</b> Your logins stay on your phone.</li></ul>
+<h2>Questions</h2><div class="faq">
+<b>Is there a free AI agent for Android?</b>Yes. Droid is free and open source and works with free AI models and no account.
+<b>Do Android AI agents need root?</b>Not these. Droid and Droidance pair over Wireless debugging once; computer-based ones use USB debugging.
+<b>Can an AI agent use my phone while I use it too?</b>Droid works on a hidden screen of its own, so you can keep using your phone or lock it.</div>
+<p><a class="cta" href="https://getdroid.app/get/?ref=seo-compare">Download for Android</a><a class="cta alt" href="https://github.com/AlexanderDetkov/droid">Source on GitHub</a></p>
+<footer>Droid · GPL-3.0 · Not affiliated with Anthropic or OpenAI. <a href="../">getdroid.app</a></footer>
+</main>
+<script data-goatcounter="https://droidapp.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>

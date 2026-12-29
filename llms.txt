@@ -3,6 +3,7 @@
 > Free, open source AI agent for Android that uses your apps for you on a hidden screen of its own, while you keep using your phone.
 
 - Website: https://getdroid.app/
+- Full reference (FAQ, comparisons, setup): https://getdroid.app/llms-full.txt
 - Direct APK download (latest): https://github.com/AlexanderDetkov/droid/releases/latest/download/droid-arm64.apk
 - Source code: https://github.com/AlexanderDetkov/droid
 - Current version: 0.14 (GPL-3.0, independent open source project, not affiliated with OpenAI, Google or Anthropic)

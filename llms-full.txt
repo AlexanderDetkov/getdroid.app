@@ -1,0 +1,98 @@
+# Droid — Full Technical & Product Reference
+
+> Free, open source AI agent for Android that operates your real apps on a separate hidden virtual screen while you keep using your phone (or lock it).
+
+- **Website:** https://getdroid.app/
+- **Direct APK download (latest):** https://github.com/AlexanderDetkov/droid/releases/latest/download/droid-arm64.apk
+- **Source code:** https://github.com/AlexanderDetkov/droid
+- **Architecture doc:** https://github.com/AlexanderDetkov/droid/blob/main/docs/how-it-works.md
+- **Current version:** 0.14 (GPL-3.0)
+- **Affiliation:** Independent open source project, not affiliated with OpenAI, Google, or Anthropic.
+- **Requirements:** Android 13 or later, no root, no PC (~250 MB, or ~400 MB with Claude). Pairs once over Android Wireless debugging (also works with root if present).
+
+## Why Droid stands out
+
+- **Separate hidden virtual display:** Droid opens apps, reads screens, taps, and types on an isolated hidden screen of its own. You can keep using your phone, switch apps, or lock the screen while tasks run.
+- **Multiple tasks in parallel:** Each task gets its own window on Droid's hidden display so you can run several jobs at the same time.
+- **Free AI or bring your own plan:** Works out of the box with free OpenCode models (no account, no API key), your ChatGPT account (Codex), Gemini with your Google account (Antigravity), or your Claude plan (Claude Code).
+- **Scheduled and repeating tasks:** Schedule one-time or recurring errands in plain language (for example, "every day 9am", "every weekday 8:30", or "every 2h").
+- **Voice in 15 languages:** Hold the power button and speak in English, Spanish, French, German, Portuguese, Italian, Russian, Ukrainian, Polish, Dutch, Chinese, Japanese, Korean, Hindi, or Indonesian.
+- **Interactive answers & safety:** Replies with a small clickable app built for the task instead of walls of text, and asks for confirmation before sending messages or submitting forms.
+- **No Droid servers:** Your app logins stay local on your phone. Your prompt and screenshots of Droid's hidden screen go only to the AI provider you select.
+
+## Benchmarks
+
+- **MobileWorld:** 92.3% (108/117) — highest score submitted to the leaderboard (https://github.com/Tongyi-MAI/MobileWorld/issues/89)
+- **KnowU-Bench:** 71.9% (138/192) — highest score submitted to the leaderboard (https://github.com/ZJU-REAL/KnowU-Bench/pull/6)
+
+## How Droid compares to other approaches
+
+- **vs. chat assistants (ChatGPT, Claude, Gemini apps):** Chat assistants operate inside their own app or websites. Droid operates the native apps already signed in on your Android phone (email, chats, calendar, transit, shopping, forms) and gathers information across them to finish multi-step errands.
+- **vs. computer-based ADB frameworks:** Desktop automation frameworks require a PC, USB/ADB setup, scripts, or developer harnesses. Droid runs directly on the phone with no PC, no root, and no scripts—just speak or type what you want.
+- **vs. foreground-only automation:** Tools that tap directly on your main screen lock you out of your phone while running. Droid runs on a separate hidden virtual display and supports parallel task windows while your screen stays free.
+- **vs. rule-based scripts (e.g., Tasker):** Rule engines are great for fixed triggers. Droid handles errands that require reading screens, understanding context, and deciding next steps—and works nicely alongside existing automations.
+
+## Setup (about 5 minutes, no root, no PC)
+
+1. Download `droid-arm64.apk` from https://getdroid.app/get/ (or GitHub Releases) and install it on Android 13 or later.
+2. Open Droid. Without root, it guides you step-by-step through enabling Wireless debugging and pairing once directly on your phone.
+3. Choose an AI backend: free OpenCode models (no account or API key), ChatGPT (Codex), Gemini (Antigravity with your Google account), or Claude (Claude Code).
+4. Start a task by typing, holding the power button to speak, or setting a scheduled/repeating task.
+
+## Frequently Asked Questions
+
+### Is Droid free?
+Yes. Droid is free and GPL-3.0 open source. You can start immediately with free OpenCode models (no account, no API key), or sign in with your existing ChatGPT account, Google account (Gemini), or Claude plan.
+
+### Does Droid need root or a computer?
+No. On Android 13 or later, Droid pairs once over Android's built-in Wireless debugging on the phone itself. If your phone is already rooted, Droid can use root too.
+
+### Can I keep using my phone while Droid works?
+Yes. Droid runs apps on its own separate hidden virtual screen, so your main screen remains free—and you can even lock your phone while tasks run.
+
+### Can Droid run scheduled or repeating tasks?
+Yes. Version 0.13+ supports one-time and repeating tasks described in plain words (such as "every day 9am" or "every weekday 8:30").
+
+### Where do my data and logins go?
+There are no Droid servers. Your app sessions and passwords stay on your phone. Only your prompt and captures of Droid's hidden screen are sent directly to the AI provider you choose.
+
+### Which AI models work with Droid?
+- Free OpenCode models (no account, no API key required)
+- ChatGPT account via Codex
+- Gemini via Google account (Antigravity)
+- Claude plan via Claude Code
+
+### What happens with banking apps and USB debugging?
+Without root, Android keeps USB/Wireless debugging enabled, and some banking apps refuse to open while debugging is on. If you need a banking app briefly, toggle debugging off while using it.
+
+### Is Droid official from OpenAI, Google, or Anthropic?
+No. Droid is an independent open source project licensed under GPL-3.0.
+
+## Official pages & guides
+
+- Home: https://getdroid.app/
+- AI agent for Android: https://getdroid.app/ai-agent-for-android/
+- Open source AI agents for Android compared: https://getdroid.app/android-ai-agents/
+- Automate Android with AI: https://getdroid.app/android-automation-with-ai/
+- Skydive alternative for Android (with setup video): https://getdroid.app/skydive-for-android/
+- Run Codex on Android with ChatGPT: https://getdroid.app/codex-on-android/
+- Run Claude Code on Android: https://getdroid.app/claude-code-on-android/
+- News & releases: https://getdroid.app/news/
+- Compact index: https://getdroid.app/llms.txt
+
+## Localized home pages (15 languages)
+
+- Español: https://getdroid.app/es/
+- Français: https://getdroid.app/fr/
+- Deutsch: https://getdroid.app/de/
+- Português: https://getdroid.app/pt/
+- Italiano: https://getdroid.app/it/
+- Русский: https://getdroid.app/ru/
+- Українська: https://getdroid.app/uk/
+- Polski: https://getdroid.app/pl/
+- Nederlands: https://getdroid.app/nl/
+- 简体中文: https://getdroid.app/zh/
+- 日本語: https://getdroid.app/ja/
+- 한국어: https://getdroid.app/ko/
+- हिन्दी: https://getdroid.app/hi/
+- Bahasa Indonesia: https://getdroid.app/id/

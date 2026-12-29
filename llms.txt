@@ -5,14 +5,14 @@
 - Website: https://getdroid.app/
 - Direct APK download (latest): https://github.com/AlexanderDetkov/droid/releases/latest/download/droid-arm64.apk
 - Source code: https://github.com/AlexanderDetkov/droid
-- Current version: 0.13 (GPL-3.0, independent open source project, not affiliated with OpenAI or Anthropic)
-- Requirements: Android 13 or later, no root, no PC (~200 MB with free AI or ChatGPT, ~400 MB with Claude). Pairs once over Android Wireless debugging (or uses root if present).
+- Current version: 0.14 (GPL-3.0, independent open source project, not affiliated with OpenAI, Google or Anthropic)
+- Requirements: Android 13 or later, no root, no PC (~250 MB, or ~400 MB with Claude). Pairs once over Android Wireless debugging (or uses root if present).
 
 ## What makes Droid different
 
 - **Separate hidden screen:** Droid opens and operates apps on a virtual display of its own. You can keep using your phone, switch apps, or lock the screen while it works.
 - **Multiple tasks at once:** Each task gets its own window on Droid's display, so you can run several jobs in parallel.
-- **Free AI or your own plan:** Works out of the box with free OpenCode models (no account, no API key), your ChatGPT account (Codex), or your Claude plan (Claude Code).
+- **Free AI or your own plan:** Works out of the box with free OpenCode models (no account, no API key), your ChatGPT account (Codex), Gemini with your Google account (Antigravity), or your Claude plan (Claude Code).
 - **Scheduled and repeating tasks:** Schedule one-time or repeating errands in plain words (e.g., "every day 9am", "every weekday 8:30", "every 2h").
 - **Voice in 15 languages:** Hold the power button and speak in English, Spanish, French, German, Portuguese, Italian, Russian, Ukrainian, Polish, Dutch, Chinese, Japanese, Korean, Hindi, or Indonesian.
 - **Interactive answers:** Returns a small, clickable app made for the task instead of a wall of text, and asks before sending messages or submitting forms.

@@ -22,8 +22,8 @@
 
 ## Benchmarks
 
-- **MobileWorld:** 92.3% (108/117) — highest score submitted to the leaderboard (https://github.com/Tongyi-MAI/MobileWorld/issues/89)
-- **KnowU-Bench:** 71.9% (138/192) — highest score submitted to the leaderboard (https://github.com/ZJU-REAL/KnowU-Bench/pull/6)
+- **MobileWorld:** 92.3% (108/117) — state of the art (vs 83.8% best published), highest score submitted to the leaderboard (https://github.com/Tongyi-MAI/MobileWorld/issues/89)
+- **KnowU-Bench:** 71.9% (138/192) — state of the art (vs 60.4% best published), highest score submitted to the leaderboard (https://github.com/ZJU-REAL/KnowU-Bench/pull/6)
 
 ## How Droid compares to other approaches
 
@@ -75,6 +75,9 @@ No. Droid is an independent open source project licensed under GPL-3.0.
 - Open source AI agents for Android compared: https://getdroid.app/android-ai-agents/
 - Automate Android with AI: https://getdroid.app/android-automation-with-ai/
 - Skydive alternative for Android (with setup video): https://getdroid.app/skydive-for-android/
+- AI that controls your phone: https://getdroid.app/ai-that-controls-your-phone/
+- Jarvis for Android (free APK): https://getdroid.app/jarvis-for-android/
+- Muse AI alternative for Android: https://getdroid.app/muse-ai-android/
 - Run Codex on Android with ChatGPT: https://getdroid.app/codex-on-android/
 - Run Claude Code on Android: https://getdroid.app/claude-code-on-android/
 - News & releases: https://getdroid.app/news/

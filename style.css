@@ -43,6 +43,9 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 .btn:active { transform: none; }
 .btn.small { height: 40px; padding: 0 18px; font-size: 15.5px; }
 .btn.big { height: 60px; padding: 0 40px; font-size: 19px; }
+.btn.ghost { background: #fff; color: var(--ink); border: 1px solid var(--line); gap: 8px; }
+.btn.ghost:hover { background: var(--panel); border-color: var(--ink-3); box-shadow: none; }
+.btn.ghost .gh { width: 18px; height: 18px; fill: currentColor; }
 :focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 .ctas { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 14px 18px; margin-top: 36px; }
 
